@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "author": "Mayara Cristina Trajano Fideles",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard-half",
+      "id": "bb1",
+      "top": 5.7,
+      "left": 252.9,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": -37.57,
+      "left": 18.22,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg2",
+      "top": 6.28,
+      "left": 390.82,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 81.6,
+      "left": 345.05,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -4.8,
+      "left": 441.05,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 4.8,
+      "left": 431.45,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": -4.8,
+      "left": 335.45,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r5",
+      "top": 81.6,
+      "left": 431.45,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r6",
+      "top": 4.8,
+      "left": 345.05,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r7",
+      "top": 91.2,
+      "left": 441.05,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r8",
+      "top": 157.55,
+      "left": 441.6,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r9",
+      "top": 186.35,
+      "left": 441.6,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r10",
+      "top": 215.15,
+      "left": 441.6,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r11",
+      "top": 243.95,
+      "left": 441.6,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn1",
+      "top": 170.6,
+      "left": 403.2,
+      "attrs": { "color": "yellow", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn2",
+      "top": 141.8,
+      "left": 403.2,
+      "attrs": { "color": "blue", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn3",
+      "top": 199.4,
+      "left": 403.2,
+      "attrs": { "color": "red", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn4",
+      "top": 228.2,
+      "left": 403.2,
+      "attrs": { "color": "white", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ],
+    [ "bb1:tp.25", "nucleo:3V3.2", "gray", [ "h-0.3", "v68.8", "h-518.4", "v-163.2" ] ],
+    [ "bb1:1b.i", "nucleo:PA6", "green", [ "v-28.8", "h-67.2", "v19.2" ] ],
+    [ "bb1:2b.h", "nucleo:PA5", "green", [ "h0", "v-48", "h-96", "v201.6" ] ],
+    [ "bb1:9t.b", "bb1:tp.7", "gray", [ "h0" ] ],
+    [ "bb1:16b.j", "nucleo:PA7", "green", [ "h-19.2", "v28.8" ] ],
+    [ "bb1:16t.e", "nucleo:PB0.2", "green", [ "h-19.2", "v9.6", "h-57.6", "v38.4" ] ],
+    [ "bb1:17t.e", "nucleo:PC7", "green", [ "h-9.6", "v9.6", "h-57.6", "v19.2" ] ],
+    [ "bb1:2t.c", "nucleo:PA9", "green", [ "h0", "v-57.6", "h96", "v403.2", "h-240", "v-144" ] ],
+    [
+      "bb1:1t.b",
+      "nucleo:PA15",
+      "green",
+      [ "v-38.4", "h76.8", "v374.4", "h-249.6", "v-115.2", "h9.6" ]
+    ],
+    [ "bb1:22t.a", "bb1:tp.17", "gray", [ "h0" ] ],
+    [ "bb1:25t.a", "bb1:tp.20", "gray", [ "h0" ] ],
+    [ "bb1:28t.a", "bb1:tp.22", "gray", [ "h0" ] ],
+    [ "sevseg2:COM.1", "bb1:9b.h", "", [ "$bb" ] ],
+    [ "sevseg2:COM.2", "bb1:9t.c", "", [ "$bb" ] ],
+    [ "sevseg2:A", "bb1:10t.c", "", [ "$bb" ] ],
+    [ "sevseg2:B", "bb1:11t.c", "", [ "$bb" ] ],
+    [ "sevseg2:C", "bb1:10b.h", "", [ "$bb" ] ],
+    [ "sevseg2:D", "bb1:8b.h", "", [ "$bb" ] ],
+    [ "sevseg2:E", "bb1:7b.h", "", [ "$bb" ] ],
+    [ "sevseg2:F", "bb1:8t.c", "", [ "$bb" ] ],
+    [ "sevseg2:G", "bb1:7t.c", "", [ "$bb" ] ],
+    [ "sevseg2:DP", "bb1:11b.h", "", [ "$bb" ] ],
+    [ "r1:1", "bb1:10b.i", "", [ "$bb" ] ],
+    [ "r1:2", "bb1:16b.i", "", [ "$bb" ] ],
+    [ "r2:1", "bb1:1t.a", "", [ "$bb" ] ],
+    [ "r2:2", "bb1:7t.a", "", [ "$bb" ] ],
+    [ "r3:1", "bb1:2t.b", "", [ "$bb" ] ],
+    [ "r3:2", "bb1:8t.b", "", [ "$bb" ] ],
+    [ "r4:1", "bb1:1b.j", "", [ "$bb" ] ],
+    [ "r4:2", "bb1:7b.j", "", [ "$bb" ] ],
+    [ "r5:1", "bb1:10t.b", "", [ "$bb" ] ],
+    [ "r5:2", "bb1:16t.b", "", [ "$bb" ] ],
+    [ "r6:1", "bb1:2b.i", "", [ "$bb" ] ],
+    [ "r6:2", "bb1:8b.i", "", [ "$bb" ] ],
+    [ "r7:1", "bb1:11t.a", "", [ "$bb" ] ],
+    [ "r7:2", "bb1:17t.a", "", [ "$bb" ] ],
+    [ "r8:1", "bb1:21t.d", "", [ "$bb" ] ],
+    [ "r8:2", "bb1:tn.17", "", [ "$bb" ] ],
+    [ "r9:1", "bb1:24t.d", "", [ "$bb" ] ],
+    [ "r9:2", "bb1:tn.20", "", [ "$bb" ] ],
+    [ "r10:1", "bb1:27t.d", "", [ "$bb" ] ],
+    [ "r10:2", "bb1:tn.22", "", [ "$bb" ] ],
+    [ "r11:1", "bb1:30t.d", "", [ "$bb" ] ],
+    [ "r11:2", "bb1:tn.25", "", [ "$bb" ] ],
+    [ "btn1:1.l", "bb1:22b.f", "", [ "$bb" ] ],
+    [ "btn1:2.l", "bb1:24b.f", "", [ "$bb" ] ],
+    [ "btn1:1.r", "bb1:22t.e", "", [ "$bb" ] ],
+    [ "btn1:2.r", "bb1:24t.e", "", [ "$bb" ] ],
+    [ "btn2:1.l", "bb1:19b.f", "", [ "$bb" ] ],
+    [ "btn2:2.l", "bb1:21b.f", "", [ "$bb" ] ],
+    [ "btn2:1.r", "bb1:19t.e", "", [ "$bb" ] ],
+    [ "btn2:2.r", "bb1:21t.e", "", [ "$bb" ] ],
+    [ "btn3:1.l", "bb1:25b.f", "", [ "$bb" ] ],
+    [ "btn3:2.l", "bb1:27b.f", "", [ "$bb" ] ],
+    [ "btn3:1.r", "bb1:25t.e", "", [ "$bb" ] ],
+    [ "btn3:2.r", "bb1:27t.e", "", [ "$bb" ] ],
+    [ "btn4:1.l", "bb1:28b.f", "", [ "$bb" ] ],
+    [ "btn4:2.l", "bb1:30b.f", "", [ "$bb" ] ],
+    [ "btn4:1.r", "bb1:28t.e", "", [ "$bb" ] ],
+    [ "btn4:2.r", "bb1:30t.e", "", [ "$bb" ] ],
+    [ "bb1:30b.j", "nucleo:PB4", "white", [ "h-67.2", "v-9.6" ] ],
+    [ "bb1:27b.j", "nucleo:PB5", "red", [ "h-48", "v-19.2" ] ],
+    [
+      "bb1:24b.j",
+      "nucleo:PB10",
+      "gold",
+      [ "h-9.6", "v67.2", "h-57.6", "v0", "h-19.2", "v-38.4" ]
+    ],
+    [ "bb1:tn.1", "nucleo:GND.5", "black", [ "v-65.6", "h-412.7", "v259.2" ] ],
+    [ "bb1:19t.a", "bb1:tp.15", "green", [ "h0" ] ],
+    [ "bb1:21b.i", "nucleo:PB3", "blue", [ "h0", "v115.2", "h-115.2" ] ]
+  ],
+  "dependencies": {}
+}
